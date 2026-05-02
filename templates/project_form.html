@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h3 class="card-title mb-3">Project Documentation Generator</h3>
+        <p class="text-muted">
+          Enter basic project details. The system will generate SRS, Project Plan, Risk Register, and Status Report
+          using standard templates.
+        </p>
+        <form method="post" action="{{ url_for('generate_docs') }}">
+          <div class="mb-3">
+            <label class="form-label">Project Name</label>
+            <input type="text" name="project_name" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Description</label>
+            <textarea name="description" rows="2" class="form-control"></textarea>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Objectives</label>
+            <textarea name="objectives" rows="2" class="form-control"></textarea>
+          </div>
+          <div class="row">
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Team Size</label>
+              <input type="number" name="team_size" class="form-control">
+            </div>
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Duration</label>
+              <input type="text" name="duration" class="form-control" placeholder="e.g. 3 months">
+            </div>
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Domain</label>
+              <input type="text" name="domain" class="form-control" placeholder="e.g. Online Library">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Requirements (one per line)</label>
+            <textarea name="requirements" rows="5" class="form-control" placeholder="The system shall allow users to search books by title, author, and ISBN."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Generate Documents</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

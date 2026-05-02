@@ -1,0 +1,7 @@
+Risk Register
+Project: Online Library Management System
+
+Example risks:
+- Schedule overrun due to requirement changes.
+- Team member unavailability.
+- Data loss due to backup failure.

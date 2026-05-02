@@ -1,0 +1,16 @@
+Project Plan
+Project: {{ project_name }}
+
+1. Overview
+Duration: {{ duration }}
+Team size: {{ team_size }}
+
+2. Phases (example)
+- Requirements Analysis
+- Design
+- Implementation
+- Testing
+- Deployment
+
+3. Objectives
+{{ objectives }}

@@ -1,0 +1,23 @@
+Software Requirements Specification (SRS)
+Project: {{ project_name }}
+
+1. Introduction
+1.1 Purpose
+This document describes the software requirements for {{ project_name }}.
+
+1.2 Scope
+{{ description }}
+
+1.3 Objectives
+{{ objectives }}
+
+2. Overall Description
+2.1 Team and Duration
+Team size: {{ team_size }}
+Duration: {{ duration }}
+Domain: {{ domain }}
+
+3. Functional Requirements
+{% for r in requirements %}
+FR{{ loop.index }}: {{ r }}
+{% endfor %}

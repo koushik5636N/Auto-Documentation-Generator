@@ -1,0 +1,15 @@
+Status Report Template
+Project: Online Library Management System
+
+Period: ____________
+
+1. Summary
+
+2. Completed Tasks
+- 
+
+3. Planned Tasks
+- 
+
+4. Issues / Risks
+- 

@@ -1,0 +1,19 @@
+Project Plan
+Project: Online Library Management System
+
+1. Overview
+Duration: 3 months
+Team size: 4
+
+2. Phases (example)
+- Requirements Analysis
+- Design
+- Implementation
+- Testing
+- Deployment
+
+3. Objectives
+Maintain an accurate catalogue of books and members.
+Provide fast book search and reservation.
+Track book issues, returns, and fines.
+Reduce manual paperwork in the library.
